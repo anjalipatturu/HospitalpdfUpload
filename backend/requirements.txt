@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pymongo
+PyPDF2
+pytesseract
+pdf2image
+pillow
+openai
+google-generativeai
